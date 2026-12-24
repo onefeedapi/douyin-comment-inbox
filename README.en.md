@@ -1,6 +1,6 @@
 # Incremental Douyin comment export · OneFeedAPI
 
-[中文](README.md) · [API](https://onefeedapi.com/apis/douyin/videos/comments/list/?utm_source=github&utm_medium=readme&utm_campaign=douyin-comment-inbox) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=readme&utm_campaign=douyin-comment-inbox) · [API Key](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=readme&utm_campaign=douyin-comment-inbox)
+[中文](README.md) · [API](https://onefeedapi.com/apis/douyin/videos/comments/list/?utm_source=github&utm_medium=readme&utm_campaign=douyin-comment-inbox) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=readme&utm_campaign=douyin-comment-inbox) · [API Key](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=readme&utm_campaign=douyin-comment-inbox&capability=douyin.videos.comments.list)
 
 Two readers can ask the same question. The sample keeps both purchase inquiries by ID and removes overlapping records. Import identifier columns as text to preserve long IDs.
 
