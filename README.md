@@ -1,5 +1,9 @@
 # 抖音评论增量导出 · OneFeedAPI
 
+评论翻页按请求分别结算。失败的请求不扣费，已成功的页面仍独立计费。成功返回空列表可能产生费用。重试前先核对请求号和[价目表](https://onefeedapi.com/zh/pricing/)。
+
+Failed requests are free. Previously successful pages are billed individually, including empty pages where applicable. Check the request ID and [pricing](https://onefeedapi.com/pricing/) before retrying.
+
 [English](README.en.md) · [API](https://onefeedapi.com/zh/apis/douyin/videos/comments/list/?utm_source=github&utm_medium=readme&utm_campaign=douyin-comment-inbox) · [Pricing](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=readme&utm_campaign=douyin-comment-inbox) · [API Key](https://onefeedapi.com/console/?utm_source=github&utm_medium=readme&utm_campaign=douyin-comment-inbox)
 
 同一句“哪里买”可能由多人提出。样例保留两条不同编号的同文咨询，但重复页只计一次。表格以文本导入 ID 列，保留长编号。
