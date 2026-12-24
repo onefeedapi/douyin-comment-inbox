@@ -4,6 +4,20 @@
 
 Two readers can ask the same question. The sample keeps both purchase inquiries by ID and removes overlapping records. Import identifier columns as text to preserve long IDs.
 
+<!-- task-install -->
+
+## Audit a support thread
+
+[Review instructions](https://github.com/onefeedapi/skills/tree/main/douyin-support-thread)
+
+```sh
+npx skills add onefeedapi/skills --skill douyin-support-thread
+```
+
+A customer asks about exchanges and shipping costs. The shop confirms exchanges only. Record the unanswered shipping question without exposing the customer name.
+
+<!-- /task-install -->
+
 ## Offline trial
 
 Use Python 3.9 or later. The default run uses bundled fixtures. Merging identical snapshots leaves only the header in new.csv.

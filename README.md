@@ -8,6 +8,22 @@ Failed requests are free. Previously successful pages are billed individually, i
 
 同一句“哪里买”可能由多人提出。样例保留两条不同编号的同文咨询，但重复页只计一次。表格以文本导入 ID 列，保留长编号。
 
+<!-- task-install -->
+
+## 售后追问是否已解决 · Audit a support thread
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/douyin-support-thread)
+
+```sh
+npx skills add onefeedapi/skills --skill douyin-support-thread
+```
+
+只看导出的对话。用户问能否换货及运费谁承担，店铺仅回复可以换货。把运费单列为未答，隐藏昵称。
+
+A customer asks about exchanges and shipping costs. The shop confirms exchanges only. Record the unanswered shipping question without exposing the customer name.
+
+<!-- /task-install -->
+
 ## 离线演示
 
 需要 Python 3.9 或更高版本。安装后默认读取本地模拟数据。把同一份结果合并两次，new.csv 应只有表头。
